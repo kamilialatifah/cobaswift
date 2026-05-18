@@ -10,12 +10,12 @@ import SwiftUI
 struct ContentView: View {
     var body: some View {
         VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+           Text("Intro to swiftUI")
+            Text("Kevin Josallll")
+            Text("Apple Developer Academy")
         }
-        .padding()
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .background(.red)
     }
 }
 
